@@ -1,0 +1,41 @@
+{
+  "project": {
+    "name": "AutoFlow AI",
+    "version": "1.0.0"
+  },
+  "ai": {
+    "provider": "deepseek",
+    "model": "deepseek-chat",
+    "api_key_env": "DEEPSEEK_API_KEY",
+    "base_url": "https://api.deepseek.com"
+  },
+  "browser": {
+    "headless": false,
+    "slow_mo": 1000,
+    "viewport": {
+      "width": 1280,
+      "height": 720
+    },
+    "timeout": {
+      "navigation": 30000,
+      "action": 5000,
+      "modal": 5000
+    }
+  },
+  "screenshot": {
+    "enabled": true,
+    "save_path": "temp_screenshots",
+    "format": "png",
+    "quality": 80
+  },
+  "logging": {
+    "enabled": true,
+    "level": "INFO",
+    "file": "logs/autoflow.log",
+    "max_size_mb": 10
+  },
+  "test_case": {
+    "supported_extensions": [".apa"],
+    "skip_ai_steps": ["open", "navigate", "goto"]
+  }
+}

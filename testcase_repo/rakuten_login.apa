@@ -1,0 +1,6 @@
+# test case comments 
+open `https://www.baidu.com/` 
+click_text "Sign In" 
+type in 123456789@qq.com in email input box 
+type in 123456789 in password input box 
+click_text "Sign In" button in the popup window
